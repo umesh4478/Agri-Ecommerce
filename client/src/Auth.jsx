@@ -83,15 +83,10 @@ function Auth(){
   )
   const data  = await response.json();
   console.log(data);
-
   if(response.ok){
-    navigate('/Home')
-  }else{
-    alert(data.message)
+    localStorage.setItem("token",data.token);
   }
-  
 }
-
     catch(error){
        console.log(error);
     }

@@ -11,7 +11,7 @@ function Header() {
     <header className="bg-[#f8f6ed] border-b border-[#e4e0d2]">
       {/* Top Offer Bar */}
       <div className="bg-[#304b32] text-white text-center py-2 text-sm">
-        <i class="fa-solid fa-leaf"></i> Natural products • Fresh from nature • Made with care
+        <i className="fa-solid fa-leaf"></i> Natural products • Fresh from nature • Made with care
       </div>
 
       {/* Main Navbar */}

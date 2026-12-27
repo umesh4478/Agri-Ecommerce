@@ -264,58 +264,53 @@ export default function NaturalStorefront() {
       </section>
 
       {/* ================= NEWSLETTER ================= */}
-      <section className="pb-24 px-4 max-w-4xl mx-auto">
+     
+<section className="pb-24 px-4 max-w-4xl mx-auto">
+  <div className="bg-emerald-950 rounded-2xl p-8 sm:p-12 text-center text-white shadow-xl">
 
-        <div className="bg-emerald-900 rounded-2xl p-8 sm:p-12 text-center text-white relative overflow-hidden shadow-xl">
+    <div className="max-w-xl mx-auto">
 
-          <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+      <div className="text-4xl mb-5">💬</div>
 
-          <div className="relative z-10 max-w-xl mx-auto">
+      <p className="text-emerald-300 text-sm uppercase tracking-widest mb-3">
+        Get In Touch
+      </p>
 
-            <h2 className="text-2xl sm:text-3xl font-serif mb-3">
-              Join the Batch List
-            </h2>
+      <h2 className="text-3xl sm:text-4xl font-serif mb-4">
+        Let's Chat on WhatsApp
+      </h2>
 
-            <p className="text-emerald-100/80 text-sm sm:text-base mb-8">
-              We restock in highly limited batches every fortnight. Sign up
-              to get VIP early access and 10% off your first checkout.
-            </p>
+      <p className="text-emerald-100/80 text-sm sm:text-base mb-8">
+        Have a question or need assistance? We're just a message away.
+        Contact us directly on WhatsApp and we'll be happy to help!
+      </p>
 
-            {subscribed ? (
+      <a
+       href="https://wa.me/919805690461?text=Hello!%20I%20visited%20your%20website%20and%20have%20a%20query.%20Could%20you%20please%20help%20me%3F"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center gap-3 px-8 py-4 bg-green-500 hover:bg-green-400 text-white font-semibold rounded-xl transition-all duration-300 hover:scale-105 shadow-lg"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+        >
+          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.48 0 .13 5.35.13 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92a11.86 11.86 0 0 0-3.46-8.42ZM12.05 21.8a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.63-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9a9.84 9.84 0 0 1 7 2.9 9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.9-9.91 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+        </svg>
 
-              <div className="p-4 bg-emerald-800/60 rounded-lg border border-emerald-700/50 text-emerald-200 font-medium">
-                ✨ Check your inbox! We've sent your 10% discount code.
-              </div>
+        Chat with Us on WhatsApp
+      </a>
 
-            ) : (
+      <p className="text-emerald-200/60 text-xs mt-5">
+        Usually replies within a short time
+      </p>
 
-              <form
-                onSubmit={handleSubscribe}
-                className="flex flex-col sm:flex-row gap-3"
-              >
-
-                {/* CHANGED: completed the missing input */}
-                <input
-                  type="email"
-                  required
-                  placeholder="Enter your email address"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  className="flex-1 px-4 py-3 rounded-lg bg-white text-stone-900 placeholder:text-stone-400 outline-none focus:ring-2 focus:ring-emerald-300"
-                />
-
-                {/* CHANGED: completed missing button */}
-                <button
-                  type="submit"
-                  className="px-6 py-3 bg-amber-100 hover:bg-amber-200 text-emerald-950 font-semibold rounded-lg transition-colors"
-                >
-                  Subscribe
-                </button>
-              </form>
-            )}
-          </div>
-        </div>
-      </section>
+    </div>
+  </div>
+</section>
 
       {/* ================= BOTTOM CTA ================= */}
       <section className="pb-24 px-4 text-center">

@@ -64,7 +64,7 @@ export const Login = async (req, resp) => {
         const token = jwt.sign(
             { id: user._id }, 
             process.env.JWT_SECRET || "your_fallback_secret_key",
-            {expiresIn:"id"}
+            {expiresIn:process.env.JWT_EXPIRES_IN || "1d"}
         );
 
         resp.status(200).json({                                      // <<< ADDED: Success response

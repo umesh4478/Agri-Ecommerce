@@ -1,10 +1,13 @@
 import React from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { Trash2, Plus, Minus, ArrowLeft, ShoppingBag } from "lucide-react";
 import { incrementQuantity, decrementQuantity, removeFromCart, clearCart } from "./redux/slices/cartSlice.js";
 
+
 export default function CartPage() {
+
+  const navigate= useNavigate();
   const cartItems = useSelector((state) => state.cart.items);
   const dispatch = useDispatch();
 
@@ -126,7 +129,8 @@ export default function CartPage() {
               </div>
 
               <button
-                onClick={() => alert("Proceeding to secure checkout...")}
+              
+                onClick={()=>navigate("/address")}
                 className="w-full py-4 bg-emerald-800 hover:bg-emerald-900 text-white font-medium rounded-xl transition-colors shadow-lg shadow-emerald-800/10"
               >
                 Proceed to Checkout

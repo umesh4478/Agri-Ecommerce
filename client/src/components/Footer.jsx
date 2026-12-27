@@ -3,211 +3,167 @@ import { Link } from "react-router-dom";
 
 function Footer() {
   return (
-    <footer className="bg-[#263b29] text-white mt-20">
+   
+<footer className="bg-emerald-950 text-emerald-50">
 
-      {/* Newsletter Section */}
-      <div className="border-b border-[#526451]">
-        <div className="max-w-7xl mx-auto px-6 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+  {/* Main Footer */}
+  <div className="max-w-7xl mx-auto px-6 pt-16 pb-10">
 
-          <div>
-            <h2 className="text-2xl font-bold">
-              Stay close to nature <i class="fa-solid fa-leaf"></i>
-            </h2>
+    {/* Brand and CTA */}
+    <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-14">
 
-            <p className="text-[#c8d0c5] mt-2">
-              Get updates about new natural products and special offers.
-            </p>
-          </div>
+      <div className="max-w-md">
+        <h2 className="text-3xl font-serif text-amber-100 mb-4">
+          🌿 Homegrown Naturals
+        </h2>
 
-          <div className="flex w-full md:w-auto">
-
-            <input
-              type="email"
-              placeholder="Enter your email"
-              className="px-5 py-3 rounded-l-full outline-none text-gray-800 w-full md:w-72"
-            />
-
-            <button className="bg-[#d88c45] px-6 py-3 rounded-r-full font-semibold hover:bg-[#c47835] transition">
-              Subscribe
-            </button>
-
-          </div>
-
-        </div>
+        <p className="text-emerald-100/70 text-sm leading-7">
+          Bringing nature closer to your home. Discover
+          our homemade natural products, thoughtfully
+          crafted with care, simplicity and love.
+        </p>
       </div>
 
+      <a
+        href="https://wa.me/919805690461?text=Hello%21%20I%20visited%20your%20website%20and%20have%20a%20query.%20Could%20you%20please%20help%20me%3F"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center gap-3 px-7 py-4 bg-amber-100 hover:bg-amber-200 text-emerald-950 font-semibold rounded-xl transition-all duration-300 hover:-translate-y-1"
+      >
+        <span className="text-xl">💬</span>
+        Chat With Us
+        <span>→</span>
+      </a>
 
-      {/* Main Footer */}
-      <div className="max-w-7xl mx-auto px-6 py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    </div>
 
-        {/* Brand */}
-        <div>
+    <div className="h-px bg-emerald-800 mb-12"></div>
 
-          <div className="flex items-center gap-2 mb-4">
-            <span className="text-3xl"><i class="fa-solid fa-leaf"></i></span>
+    {/* Footer Links */}
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-14">
 
-            <h2 className="text-2xl font-bold">
-              NatureNest
-            </h2>
-          </div>
+      {/* About */}
+      <div>
+        <h3 className="text-amber-100 font-semibold text-lg mb-5">
+          About Us
+        </h3>
 
-          <p className="text-[#c8d0c5] leading-7">
-            Bringing the goodness of nature closer to you.
-            Discover carefully selected natural products
-            for a healthier and simpler lifestyle.
-          </p>
+        <p className="text-sm text-emerald-100/65 leading-7">
+          We believe in the beauty of natural living.
+          Our goal is to bring quality homemade products
+          and a little touch of nature into your everyday life.
+        </p>
+      </div>
 
-          {/* Social */}
-          <div className="flex gap-3 mt-6">
+      {/* Explore */}
+      <div>
+        <h3 className="text-amber-100 font-semibold text-lg mb-5">
+          Explore
+        </h3>
 
-            <button className="w-10 h-10 rounded-full bg-[#3b513e] hover:bg-[#d88c45] transition">
-              <i class="fa-solid fa-camera"></i>
-            </button>
-
-            <button className="w-10 h-10 rounded-full bg-[#3b513e] hover:bg-[#d88c45] transition">
-              <i class="fa-solid fa-book-open"></i>
-            </button>
-
-            <button className="w-10 h-10 rounded-full bg-[#3b513e] hover:bg-[#d88c45] transition">
-              🐦
-            </button>
-
-          </div>
-
-        </div>
-
-
-        {/* Shop */}
-        <div>
-          <h3 className="text-lg font-semibold mb-5">
-            Shop
-          </h3>
-
-          <div className="space-y-3 text-[#c8d0c5]">
-
-            <Link
-              to="/products"
-              className="block hover:text-white transition"
-            >
-              All Products
-            </Link>
-
-            <Link
-              to="/products"
-              className="block hover:text-white transition"
-            >
-              Natural Skincare
-            </Link>
-
-            <Link
-              to="/products"
-              className="block hover:text-white transition"
-            >
-              Organic Foods
-            </Link>
-
-            <Link
-              to="/products"
-              className="block hover:text-white transition"
-            >
-              Herbal Products
-            </Link>
-
-            <Link
-              to="/products"
-              className="block hover:text-white transition"
-            >
-              Best Sellers
-            </Link>
-
-          </div>
-        </div>
-
-
-        {/* Information */}
-        <div>
-
-          <h3 className="text-lg font-semibold mb-5">
-            Information
-          </h3>
-
-          <div className="space-y-3 text-[#c8d0c5]">
-
-            <Link to="/about" className="block hover:text-white transition">
+        <ul className="space-y-3 text-sm text-emerald-100/70">
+          <li>
+            <a href="#home" className="hover:text-amber-200 transition-colors">
+              Home
+            </a>
+          </li>
+          <li>
+            <a href="#products" className="hover:text-amber-200 transition-colors">
+              Our Products
+            </a>
+          </li>
+          <li>
+            <a href="#about" className="hover:text-amber-200 transition-colors">
               About Us
-            </Link>
-
-            <Link to="/contact" className="block hover:text-white transition">
+            </a>
+          </li>
+          <li>
+            <a href="#contact" className="hover:text-amber-200 transition-colors">
               Contact Us
-            </Link>
+            </a>
+          </li>
+        </ul>
+      </div>
 
-            <Link to="/shipping" className="block hover:text-white transition">
-              Shipping & Delivery
-            </Link>
+      {/* Customer Support */}
+      <div>
+        <h3 className="text-amber-100 font-semibold text-lg mb-5">
+          Customer Support
+        </h3>
 
-            <Link to="/returns" className="block hover:text-white transition">
-              Returns
-            </Link>
-
-            <Link to="/privacy" className="block hover:text-white transition">
+        <ul className="space-y-3 text-sm text-emerald-100/70">
+          <li>
+            <a href="#faq" className="hover:text-amber-200 transition-colors">
+              FAQs
+            </a>
+          </li>
+          <li>
+            <a href="#shipping" className="hover:text-amber-200 transition-colors">
+              Shipping Information
+            </a>
+          </li>
+          <li>
+            <a href="#privacy" className="hover:text-amber-200 transition-colors">
               Privacy Policy
-            </Link>
-
-          </div>
-
-        </div>
-
-
-        {/* Contact */}
-        <div>
-
-          <h3 className="text-lg font-semibold mb-5">
-            Get in touch
-          </h3>
-
-          <div className="space-y-4 text-[#c8d0c5]">
-
-            <p>
-              📍 From nature, with love
-            </p>
-
-            <p>
-              📧 hello@naturenest.com
-            </p>
-
-            <p>
-              📞 +91 98765 43210
-            </p>
-
-            <p>
-              🕒 Mon - Sat : 9 AM - 6 PM
-            </p>
-
-          </div>
-
-        </div>
-
+            </a>
+          </li>
+          <li>
+            <a href="#terms" className="hover:text-amber-200 transition-colors">
+              Terms & Conditions
+            </a>
+          </li>
+        </ul>
       </div>
 
+      {/* Contact */}
+      <div>
+        <h3 className="text-amber-100 font-semibold text-lg mb-5">
+          Get In Touch
+        </h3>
 
-      {/* Bottom */}
-      <div className="border-t border-[#526451]">
+        <div className="space-y-4 text-sm text-emerald-100/70">
 
-        <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row justify-between items-center gap-3 text-sm text-[#aeb8aa]">
+          <a
+            href="https://wa.me/919805690461"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 hover:text-amber-200 transition-colors"
+          >
+            <span>📱</span>
+            +91 98056 90461
+          </a>
 
-          <p>
-            © 2026 NatureNest. All rights reserved.
+          <p className="flex items-start gap-3">
+            <span>🌱</span>
+            <span>Made with care, inspired by nature.</span>
           </p>
 
-          <p>
-            Made with 🌿 for nature lovers
+          <p className="text-emerald-100/50 leading-6">
+            Have a question? We're always happy to help!
           </p>
 
         </div>
-
       </div>
 
-    </footer>
+    </div>
+
+    {/* Bottom Footer */}
+    <div className="border-t border-emerald-800 pt-7 flex flex-col sm:flex-row justify-between items-center gap-4">
+
+      <p className="text-xs text-emerald-100/50 text-center">
+        © {new Date().getFullYear()} Homegrown Naturals.
+        All rights reserved.
+      </p>
+
+      <p className="text-xs text-emerald-100/50">
+        Made with ❤️ for natural living.
+      </p>
+
+    </div>
+
+  </div>
+</footer>
+
   );
 }
 

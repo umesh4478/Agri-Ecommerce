@@ -8,9 +8,9 @@ import CartPage from './pages/cartPage'
 import Products from './pages/Products'
 import Home from './pages/Home'
 import Profile from './pages/ProfilePage'
-<head>
-  
-</head>
+import ProtectedRoute from './components/ProtectedRoutes'
+import AddressDetails from './pages/AddressDetails'
+
 
 export const App = () => {
   const location = useLocation();
@@ -19,6 +19,7 @@ export const App = () => {
   return (
     <div>
     {!isAuthPage && <Header/> }
+    
 
     <Routes>
     <Route path='/'
@@ -31,23 +32,51 @@ export const App = () => {
       <Route path='/signup'
       element={<Auth/>} 
        />
+    
 
-       <Route path='/home'
-       element={<Home/>} />
+       <Route path='/Home'
+       element={
+        <ProtectedRoute>
+
+       <Home/>
+        </ProtectedRoute>
+       } />
 
        <Route path='/cart'
-       element={<CartPage/>}
+       element={
+        <ProtectedRoute>
+
+       <CartPage/>
+        </ProtectedRoute>
+      }
        />
        
        <Route path='/products'
-       element={<Products/>} 
+       element={
+        <ProtectedRoute>
+
+       <Products/>
+        </ProtectedRoute>
+      } 
        />
 
        <Route path='/profile'
-        element={<Profile/>}
-       />
-     
+        element={
+          <ProtectedRoute>
+        <Profile/>
+          </ProtectedRoute>
+      }
+        />
+        <Route path='/address'
+         element={
+          <ProtectedRoute>
+            <AddressDetails />
+          </ProtectedRoute>
+         }
+        />
        
+       <Route path="*" element={<Navigate to="/login" replace />} />
+    
     </Routes>
 
     {!isAuthPage && <Footer/> }
